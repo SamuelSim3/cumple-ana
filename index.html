@@ -114,7 +114,7 @@ document.querySelectorAll("[data-r]").forEach(b => b.onclick = () => {
   campana.currentTime = 0;
   campana.play().catch(() => {});
   msg.textContent = "¡Gracias! Abriendo WhatsApp…";
-  setTimeout(() => { window.location.href = `https://wa.me/${TELEFONO}?text=${encodeURIComponent(t)}`; }, 1500);
+  setTimeout(() => { window.location.href = `https://wa.me/${TELEFONO}?text=${encodeURIComponent(t)}`; }, 2000);
 });
 </script>
 <div id="abrir" role="button" tabindex="0" aria-label="Abrir invitación">
